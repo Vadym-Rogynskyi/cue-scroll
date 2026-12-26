@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cue Scroll</title>
+<meta name="description" content="A teleprompter that times your script, marks your breaths and scrolls at the speed you actually talk.">
+<meta property="og:title" content="Cue Scroll">
+<meta property="og:description" content="A teleprompter that times your script, marks your breaths and scrolls at the speed you actually talk.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/cue-scroll/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/cue-scroll/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Cue Scroll</h1><button class="go" id="go">Start prompter</button></header><main><textarea id="tx" aria-label="Script" spellcheck="true"></textarea><aside><section><h2>Running time</h2><div class="big" id="rt"></div><p id="wc"></p></section><section><label>Speaking pace<output id="wl"></output><input type="range" id="w" min="80" max="220" value="140"></label><label>Text size<output id="fl"></output><input type="range" id="f" min="28" max="120" value="64"></label><label>Target minutes<output id="tl"></output><input type="range" id="t" min="1" max="20" step=".5" value="2"></label></section><section><h2>Marks</h2><p><kbd>/</kbd> take a breath, <kbd>*word*</kbd> lean on it, <kbd>~phrase~</kbd> slow down.</p></section><section><h2>Rehearsals</h2><ol id="lg"></ol></section></aside></main><div id="pr" hidden><div class="x" id="x"></div><div class="ln"></div><div class="hud"><button id="pp">Pause</button><button id="sl">Slower</button><button id="fa">Faster</button><button id="mi">Mirror</button><button id="rs">Restart</button><button id="en">Finish</button><span id="tm"></span></div></div>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
